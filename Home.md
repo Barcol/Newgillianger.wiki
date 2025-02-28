@@ -27,7 +27,7 @@ Suggested PR order:
   - password_hash,
   - UUID insted of normal ID
 
-and its validations:
+- and its validations:
   - unique, present and valid email
   - present password
 
