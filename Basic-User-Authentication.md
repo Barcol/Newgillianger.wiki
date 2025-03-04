@@ -1,10 +1,10 @@
 ```
 Suggested PR order:
 
-        1. Introduce User model
+   [✔]  1. Introduce User model
                 |
                 V
-        2. Enable secure user account creation
+   [✔]  2. Enable secure user account creation
                 |
                 V
         3. User authentication
