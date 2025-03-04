@@ -7,13 +7,13 @@ Suggested PR order:
    [✔]  2. Enable secure user account creation
                 |
                 V
-        3. User authentication
+   [P]  3. User authentication
           |                 |
           v                 v
-    4. User edit     5. User show/index
+ [B] 4. User edit  [B] 5. User show/index
           |                 
           v 
-    6. User password recovery
+ [B] 6. User password recovery
                 
 ```
 ## 1. Introduce User model:
