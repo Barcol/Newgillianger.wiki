@@ -7,7 +7,7 @@ Suggested PR order:
    [✔]  2. Enable secure user account creation
                 |
                 V
-   [P]  3. User authentication
+   [✔]  3. User authentication
           |                 |
           v                 v
  [B] 4. User edit  [B] 5. User show/index
