@@ -10,7 +10,7 @@ Suggested PR order:
    [✔]  3. User authentication
           |                 |
           v                 v
- [B] 4. User edit  [B] 5. User show/index
+ [✔] 4. User edit  [B] 5. User show/index
           |                 
           v 
  [B] 6. User password recovery
